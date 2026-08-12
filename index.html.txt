@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ΣΥΜΠΛΗΡΩΣΕ_ΕΠΩΝΥΜΙΑ_ΙΚΕ</title>
+  <meta
+    name="description"
+    content="Επίσημη εταιρική ιστοσελίδα της ΣΥΜΠΛΗΡΩΣΕ_ΕΠΩΝΥΜΙΑ_ΙΚΕ."
+  />
+
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #20242a;
+      --muted: #667085;
+      --border: #e4e7ec;
+      --accent: #243b53;
+      --accent-soft: #eef3f7;
+      --max-width: 920px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family:
+        Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial,
+        sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .hero {
+      background: var(--accent);
+      color: white;
+      padding: 72px 24px 64px;
+    }
+
+    .hero-inner,
+    .container {
+      width: min(100%, var(--max-width));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 18px 0 0;
+      max-width: 650px;
+      font-size: 1.05rem;
+      opacity: 0.88;
+    }
+
+    main {
+      padding: 40px 24px 72px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(16, 24, 40, 0.04);
+    }
+
+    h2 {
+      margin: 0 0 20px;
+      font-size: 1.35rem;
+      letter-spacing: -0.01em;
+    }
+
+    .details {
+      margin: 0;
+      display: grid;
+      grid-template-columns: minmax(180px, 0.8fr) 1.6fr;
+      column-gap: 28px;
+      row-gap: 0;
+    }
+
+    .details dt,
+    .details dd {
+      margin: 0;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .details dt {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .details dd {
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
+
+    .details dt:last-of-type,
+    .details dd:last-of-type {
+      border-bottom: 0;
+    }
+
+    .partner {
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #fcfcfd;
+    }
+
+    .partner + .partner {
+      margin-top: 14px;
+    }
+
+    .partner h3 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+    }
+
+    .partner p {
+      margin: 5px 0;
+      color: var(--muted);
+    }
+
+    .notice {
+      padding: 18px 20px;
+      background: var(--accent-soft);
+      border-radius: 12px;
+      color: #344054;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 24px 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      width: min(100%, var(--max-width));
+      margin: 0 auto;
+    }
+
+    @media (max-width: 680px) {
+      .hero {
+        padding: 52px 20px 48px;
+      }
+
+      main {
+        padding: 28px 16px 56px;
+      }
+
+      .card {
+        padding: 22px 18px;
+        border-radius: 14px;
+      }
+
+      .details {
+        display: block;
+      }
+
+      .details dt {
+        padding-bottom: 4px;
+        border-bottom: 0;
+      }
+
+      .details dd {
+        padding-top: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Εταιρική Ιστοσελίδα</p>
+      <h1>QA LEAD ΜΟΝΟΠΡΟΣΩΠΗ ΙΚΕ</h1>
+      <p>
+        Επίσημη ιστοσελίδα εταιρικής δημοσιότητας και παρουσίασης των βασικών
+        στοιχείων της εταιρείας.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <section class="card">
+        <h2>Στοιχεία Εταιρείας</h2>
+
+        <dl class="details">
+          <dt>Επωνυμία</dt>
+          <dd>QA LEAD ΜΟΝΟΠΡΟΣΩΠΗ ΙΚΕ</dd>
+
+          <dt>Διακριτικός Τίτλος</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΔΙΑΚΡΙΤΙΚΟ_ΤΙΤΛΟ</dd>
+
+          <dt>Νομική Μορφή</dt>
+          <dd>Ιδιωτική Κεφαλαιουχική Εταιρεία (Ι.Κ.Ε.)</dd>
+
+          <dt>Αριθμός Γ.Ε.ΜΗ.</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΑΡΙΘΜΟ_ΓΕΜΗ</dd>
+
+          <dt>Α.Φ.Μ.</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΑΦΜ</dd>
+
+          <dt>Έδρα</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΕΔΡΑ</dd>
+
+          <dt>Διεύθυνση</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΔΙΕΥΘΥΝΣΗ</dd>
+
+          <dt>Εταιρικό Κεφάλαιο</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΕΤΑΙΡΙΚΟ_ΚΕΦΑΛΑΙΟ €</dd>
+
+          <dt>Εγγυητικές Εισφορές</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΠΟΣΟ_Η_0 €</dd>
+        </dl>
+      </section>
+
+      <section class="card">
+        <h2>Εταίροι</h2>
+
+        <!--
+          ΑΝ ΥΠΑΡΧΕΙ ΜΟΝΟ ΕΝΑΣ ΕΤΑΙΡΟΣ:
+          κράτησε μόνο το παρακάτω block .partner.
+
+          ΑΝ ΥΠΑΡΧΟΥΝ ΠΕΡΙΣΣΟΤΕΡΟΙ:
+          αντέγραψε ολόκληρο το block .partner για κάθε εταίρο.
+        -->
+
+        <article class="partner">
+          <h3>ΣΥΜΠΛΗΡΩΣΕ_ΟΝΟΜΑΤΕΠΩΝΥΜΟ_ΕΤΑΙΡΟΥ</h3>
+          <p><strong>Διεύθυνση:</strong> ΣΥΜΠΛΗΡΩΣΕ_ΔΙΕΥΘΥΝΣΗ_ΕΤΑΙΡΟΥ</p>
+          <p><strong>Κατηγορία εισφοράς:</strong> ΣΥΜΠΛΗΡΩΣΕ_ΚΑΤΗΓΟΡΙΑ_ΕΙΣΦΟΡΑΣ</p>
+        </article>
+
+      </section>
+
+      <section class="card">
+        <h2>Διαχείριση</h2>
+
+        <dl class="details">
+          <dt>Διαχειριστής</dt>
+          <dd>ΣΥΜΠΛΗΡΩΣΕ_ΟΝΟΜΑΤΕΠΩΝΥΜΟ_ΔΙΑΧΕΙΡΙΣΤΗ</dd>
+
+          <dt>Ιδιότητα</dt>
+          <dd>Διαχειριστής της εταιρείας</dd>
+        </dl>
+      </section>
+
+      <section class="card">
+        <h2>Επικοινωνία</h2>
+
+        <dl class="details">
+          <dt>Email</dt>
+          <dd>
+            <a href="mailto:ΣΥΜΠΛΗΡΩΣΕ_EMAIL">ΣΥΜΠΛΗΡΩΣΕ_EMAIL</a>
+          </dd>
+
+          <dt>Τηλέφωνο</dt>
+          <dd>
+            <a href="tel:ΣΥΜΠΛΗΡΩΣΕ_ΤΗΛΕΦΩΝΟ">ΣΥΜΠΛΗΡΩΣΕ_ΤΗΛΕΦΩΝΟ</a>
+          </dd>
+        </dl>
+      </section>
+
+      <div class="notice">
+        Τα στοιχεία της παρούσας ιστοσελίδας δημοσιεύονται για σκοπούς
+        εταιρικής ενημέρωσης και δημοσιότητας.
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      © <span id="year">2026</span> ΣΥΜΠΛΗΡΩΣΕ_ΕΠΩΝΥΜΙΑ_ΙΚΕ
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
